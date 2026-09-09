@@ -1,9 +1,14 @@
 /* Whole page */
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: cursive, sans-serif;
     background-color: #f8eaf2;
     color: #333;
+    padding: 10px 20px;
+}
+img {
+     display: block;
+    margin: 0 auto;
 }
 
 /* Navbar */
