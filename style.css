@@ -7,8 +7,8 @@
   --accent: #2447b3;
   color-scheme: light dark;
 }
-nav a:hover {
-  color: var(--muted);
+nav a:hover, nav a.active {
+  color: var(--accent);
   background: none;
 }
 @media (prefers-color-scheme: dark) {
